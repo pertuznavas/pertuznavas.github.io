@@ -9,7 +9,7 @@ Ingeniero de Sistemas con más de 7 años de experiencia diseñando, construyend
 ## Experiencia Laboral
 
 **Ombia — Líder Técnico / Ingeniero Senior .NET** | Febrero 2025 – Septiembre 2026
-* Ascendido a Líder Técnico durante el primer mes por capacidad de ejecución y criterio arquitectónico.
+* Fui ascendido a Líder Técnico durante el primer mes por capacidad de ejecución y criterio arquitectónico.
 * Lideré células de desarrollo backend (de 10 a 5 desarrolladores según la fase del producto) entregando APIs REST escalables y servicios de integración con .NET 8 y Entity Framework Core.
 * Diseñé y administré el despliegue de servicios en Azure App Services, bases de datos en Azure SQL Server y publicación segura de APIs mediante Azure API Management (APIM).
 * Definí estándares de Clean Architecture, revisiones de código (code reviews) y pruebas unitarias, elevando la calidad técnica del equipo en ciclos Scrum de dos semanas.
@@ -24,14 +24,15 @@ Ingeniero de Sistemas con más de 7 años de experiencia diseñando, construyend
 
 ## Proyectos Técnicos y Herramientas
 * **CodeAnalyzer (Análisis Estático con Roslyn):** Desarrollé analizadores personalizados de Roslyn y *code fixes* automáticos en tiempo de compilación para garantizar estándares de backend (nomenclatura, inmutabilidad de DTOs, uso de `DateTimeOffset`, logging estructurado), con pruebas unitarias y empaquetado automático en NuGet vía GitHub Actions.
-* **FastMapper (Librería de Rendimiento en .NET):** Construí un mapeador ligero de objetos utilizando *Expression Trees* compilados en C# con caché de reflexión, configuración por atributos y soporte nativo para Inyección de Dependencias.
+* **FastMapper (Librería de Rendimiento en .NET):** Construí un mapeador ligero de objetos utilizando *Expression Trees* compilados en C#: cada par de tipos se compila una sola vez en un delegado en caché (sin reflexión en cada llamada), con configuración por atributos, perfiles de mapeo y soporte nativo para Inyección de Dependencias.
+* **SGC Dashboard (Plataforma de KPIs ISO 9001):** Desarrollé una API en ASP.NET Core con arquitectura por features (no conformidades, acciones correctivas, auditorías, capacitaciones, satisfacción del cliente), EF Core con proveedores intercambiables PostgreSQL/SQLite, Docker y un frontend en React con gráficos interactivos.
 
 ## Habilidades Técnicas
 * **Stack Principal:** C#, .NET 8, .NET Core, .NET Framework, .NET Standard, ASP.NET Core, Web API
 * **Arquitectura y Buenas Prácticas:** Clean Architecture, Microservicios, APIs REST, SOLID, Patrones de Diseño, Unit Testing (xUnit/NUnit), CI/CD, Scrum
 * **Bases de Datos y ORMs:** SQL Server, Azure SQL, PostgreSQL, SQLite, Entity Framework Core, Dapper, Procedimientos Almacenados
 * **Cloud y Herramientas:** Microsoft Azure (App Services, API Management, Azure SQL), Git, GitHub Actions, Docker
-* **Frontend y Desktop:** Angular, WPF, Avalonia UI, Xamarin, Razor Pages
+* **Frontend y Desktop:** Angular, React, WPF, Avalonia UI, Xamarin, Razor Pages
 * **Productividad con IA:** Claude Code, Codex
 
 ## Educación

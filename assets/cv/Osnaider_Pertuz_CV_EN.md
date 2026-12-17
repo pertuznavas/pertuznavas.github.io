@@ -24,14 +24,15 @@ Senior Software Engineer with 7+ years of experience designing, building, and sc
 
 ## Technical Projects & Tooling
 * **CodeAnalyzer (Roslyn Static Analysis):** Built custom Roslyn analyzers and automated code fixes enforcing backend conventions at compile time (naming, DTO immutability, `DateTimeOffset` usage, structured logging), backed by unit tests and automated NuGet packaging via GitHub Actions.
-* **FastMapper (.NET Performance Library):** Engineered a lightweight object-to-object mapper using compiled C# Expression Trees with reflection caching, attribute-based configuration, and native Dependency Injection support.
+* **FastMapper (.NET Performance Library):** Engineered a lightweight object-to-object mapper using compiled C# Expression Trees: each type pair is compiled once into a cached delegate (no per-call reflection), with attribute-based configuration, mapping profiles, and native Dependency Injection support.
+* **SGC Dashboard (ISO 9001 KPI Platform):** Built an ASP.NET Core API with a feature-based architecture (non-conformities, corrective actions, audits, training, customer satisfaction), EF Core with swappable PostgreSQL/SQLite providers, Docker, and a React front end with interactive charts.
 
 ## Technical Skills
 * **Core Stack:** C#, .NET 8, .NET Core, .NET Framework, .NET Standard, ASP.NET Core, Web API
 * **Architecture & Practices:** Clean Architecture, Microservices, RESTful APIs, SOLID, Design Patterns, Unit Testing (xUnit/NUnit), CI/CD, Agile/Scrum
 * **Data & ORMs:** SQL Server, Azure SQL, PostgreSQL, SQLite, Entity Framework Core, Dapper, Stored Procedures
 * **Cloud & DevOps:** Microsoft Azure (App Services, API Management, Azure SQL), Git, GitHub Actions, Docker
-* **Frontend & Desktop:** Angular, WPF, Avalonia UI, Xamarin, Razor Pages
+* **Frontend & Desktop:** Angular, React, WPF, Avalonia UI, Xamarin, Razor Pages
 * **Modern Tooling:** AI-Assisted Development (Claude Code, Codex)
 
 ## Education
