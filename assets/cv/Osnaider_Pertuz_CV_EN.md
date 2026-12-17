@@ -4,13 +4,13 @@ Barranquilla, Colombia | Osnaiderpertuz@gmail.com
 [LinkedIn](https://www.linkedin.com/in/osnaider-pertuz) | [Portfolio](https://pertuznavas.github.io/)
 
 ## Professional Summary
-Senior Software Engineer with 7+ years of experience designing, building, and scaling backend systems and APIs in the .NET ecosystem (.NET 8, .NET Core, .NET Framework). Proven track record leading backend engineering teams, architecting cloud-native solutions on Azure (App Services, API Management, Azure SQL), and modernizing legacy enterprise systems. Strong focus on Clean Architecture, system integrations, database performance, and pragmatic engineering delivery.
+Senior Software Engineer with 7+ years of experience designing, building, and scaling backend systems and APIs in the .NET ecosystem (.NET 10, .NET 8, .NET Core, .NET Framework). Proven track record leading backend engineering teams, architecting cloud-native solutions on Azure (App Services, API Management, Azure SQL), and modernizing legacy enterprise systems. Strong focus on Clean Architecture, system integrations, database performance, and pragmatic engineering delivery.
 
 ## Work Experience
 
 **Ombia — Technical Lead / Senior .NET Engineer** | Feb 2025 – Sep 2026
 * Promoted to Technical Lead within the first month based on architectural ownership and delivery execution.
-* Led backend engineering squads (scaling from 10 to 5 engineers across development and stabilization phases) to deliver high-availability REST APIs and third-party system integrations using .NET 8 and EF Core.
+* Led backend engineering squads (scaling from 10 to 5 engineers across development and stabilization phases) to deliver high-availability REST APIs and third-party system integrations using .NET 10, .NET 8 and EF Core.
 * Architected and deployed cloud infrastructure on Azure App Services, Azure SQL Server, and Azure API Management (APIM), centralizing API security, routing, and rate limiting.
 * Established Clean Architecture guidelines, automated code review standards, and unit testing practices, improving code maintainability and release predictability across two-week Scrum sprints.
 * Spearheaded a secondary greenfield project with a 2-developer squad while collaborating cross-functionally with Angular and NestJS teams (contributing directly to Angular features when needed).
@@ -28,7 +28,7 @@ Senior Software Engineer with 7+ years of experience designing, building, and sc
 * **SGC Dashboard (ISO 9001 KPI Platform):** Built an ASP.NET Core API with a feature-based architecture (non-conformities, corrective actions, audits, training, customer satisfaction), EF Core with swappable PostgreSQL/SQLite providers, Docker, and a React front end with interactive charts.
 
 ## Technical Skills
-* **Core Stack:** C#, .NET 8, .NET Core, .NET Framework, .NET Standard, ASP.NET Core, Web API
+* **Core Stack:** C#, .NET 10, .NET 8, .NET Core, .NET Framework, .NET Standard, ASP.NET Core, Web API
 * **Architecture & Practices:** Clean Architecture, Microservices, RESTful APIs, SOLID, Design Patterns, Unit Testing (xUnit/NUnit), CI/CD, Agile/Scrum
 * **Data & ORMs:** SQL Server, Azure SQL, PostgreSQL, SQLite, Entity Framework Core, Dapper, Stored Procedures
 * **Cloud & DevOps:** Microsoft Azure (App Services, API Management, Azure SQL), Git, GitHub Actions, Docker
